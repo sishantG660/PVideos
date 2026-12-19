@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PVideos — Watch</title>
+  <meta name="description" content="PVideos: one creator uploads, everyone can watch.">
+  <meta name="theme-color" content="#0f0f0f">
+  <meta property="og:title" content="PVideos">
+  <meta property="og:description" content="One creator uploads. Everyone can watch.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff0033'/%3E%3Cpath d='M40 30 L72 50 L40 70 Z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="PVideos home">
+      <span class="brand-mark" aria-hidden="true">▶</span>
+      <span class="brand-name">P<em>Videos</em></span>
+    </a>
+
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Search videos" aria-label="Search videos" autocomplete="off">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+
+    <nav class="top-actions" aria-label="Main">
+      <a class="ghost-btn" href="#/studio">Owner studio</a>
+      <a class="upload-btn" href="#/studio"><span aria-hidden="true">＋</span> Upload</a>
+      <span class="avatar" title="PVideos" aria-label="Channel owner: Siahant">P</span>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Browse">
+      <a href="#/" data-nav="home"><span>⌂</span> Home</a>
+      <a href="#/" data-nav="latest"><span>◷</span> Latest</a>
+      <a href="#/" data-nav="saved"><span>▣</span> Saved</a>
+      <a href="#/studio" data-nav="studio"><span>⬆</span> Owner studio</a>
+      <div class="side-note">
+        <strong>View-only for visitors</strong>
+        <p>Only the channel owner can publish here. Uploads are protected by the owner’s GitHub account — there is no public upload form.</p>
+      </div>
+    </aside>
+
+    <main id="app" class="main" tabindex="-1">
+      <p class="loading">Loading videos…</p>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="#/">⌂<small>Home</small></a>
+    <a href="#/studio" class="mobile-upload">＋<small>Upload</small></a>
+    <a href="#/" data-mobile-saved>▣<small>Saved</small></a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
