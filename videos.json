@@ -1,1 +1,42 @@
-{"channel":{"handle":"@PVideos","name":"PVideos","owner":"Siahant","tagline":"One creator uploads. Everyone can watch."},"videos":[{"category":"Demo","date":"2026-12-20","demo":true,"description":"This is a clearly labelled demo so you can test the player, search and sharing. Delete this entry from videos.json when you publish your own videos.\n\nDemo film: Big Buck Bunny (Blender Foundation).","duration":"9:56","id":"demo-big-buck-bunny","poster":"","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4","tags":["demo","animation"],"title":"Demo video — replace me with your first upload","type":"url"},{"category":"Demo","date":"2026-12-19","demo":true,"description":"Another labelled demo for testing. Your own uploads can be MP4/WebM files in the videos folder, or YouTube links for large videos.\n\nDemo film: Elephants Dream (Blender Foundation).","duration":"10:53","id":"demo-elephants-dream","poster":"","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4","tags":["demo","film"],"title":"Demo video 2 — test the watch page and related videos","type":"url"}]}
+{
+  "channel": {
+    "handle": "@PVideos",
+    "name": "PVideos",
+    "owner": "Siahant",
+    "tagline": "One creator uploads. Everyone can watch."
+  },
+  "videos": [
+    {
+      "id": "demo-big-buck-bunny",
+      "title": "Demo video — replace me with your first upload",
+      "description": "This is a clearly labelled demo so you can test the player, search and sharing. Delete this entry from videos.json when you publish your own videos.\n\nDemo film: Big Buck Bunny (Blender Foundation), played via YouTube — the same way large videos of yours will play here.",
+      "category": "Demo",
+      "date": "2026-12-20",
+      "duration": "10:35",
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "poster": "",
+      "tags": [
+        "demo",
+        "animation"
+      ],
+      "demo": true
+    },
+    {
+      "id": "demo-sintel",
+      "title": "Demo video 2 — test the watch page and related videos",
+      "description": "Another labelled demo for testing. Your own uploads can be MP4/WebM files in the videos folder, or YouTube links for large videos.\n\nDemo film: Sintel (Blender Foundation), played via YouTube.",
+      "category": "Demo",
+      "date": "2026-12-19",
+      "duration": "14:48",
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
+      "poster": "",
+      "tags": [
+        "demo",
+        "film"
+      ],
+      "demo": true
+    }
+  ]
+}
